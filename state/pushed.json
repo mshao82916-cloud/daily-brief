@@ -58,5 +58,65 @@
   "url": "https://news.ycombinator.com/item?id=50908326",
   "title": "Ask HN: Are you using your co-workers vibecoded tools?",
   "ts": 1797399291.3569233
+ },
+ {
+  "url": "https://github.com/openai/plugins",
+  "title": "openai/plugins",
+  "ts": 1797424456.3411677
+ },
+ {
+  "url": "https://github.com/shanraisshan/claude-code-best-practice",
+  "title": "shanraisshan/claude-code-best-practice",
+  "ts": 1797424456.3411677
+ },
+ {
+  "url": "https://github.com/Zaneris/passenger",
+  "title": "Zaneris/passenger",
+  "ts": 1797424456.3411677
+ },
+ {
+  "url": "https://github.com/jamwithai/production-agentic-rag-course",
+  "title": "jamwithai/production-agentic-rag-course",
+  "ts": 1797424456.3411677
+ },
+ {
+  "url": "https://github.com/vllm-project/vllm-ascend",
+  "title": "vllm-project/vllm-ascend",
+  "ts": 1797424456.3411677
+ },
+ {
+  "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+  "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+  "ts": 1797424456.3411677
+ },
+ {
+  "url": "https://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
+  "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
+  "ts": 1797424456.3411677
+ },
+ {
+  "url": "https://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
+  "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
+  "ts": 1797424456.3411677
+ },
+ {
+  "url": "https://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html",
+  "title": "科技爱好者周刊（第 421 期）：AI 的疯狂造富",
+  "ts": 1797424456.3411677
+ },
+ {
+  "url": "https://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html",
+  "title": "科技爱好者周刊（第 420 期）：最分心的一年",
+  "ts": 1797424456.3411677
+ },
+ {
+  "url": "https://www.ruanyifeng.com/blog/2026/11/weekly-issue-419.html",
+  "title": "科技爱好者周刊（第 419 期）：机房来了，写字楼走了",
+  "ts": 1797424456.3411677
+ },
+ {
+  "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+  "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+  "ts": 1797424456.3411677
  }
 ]
