@@ -178,5 +178,65 @@
   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
   "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
   "ts": 1797468544.648737
+ },
+ {
+  "url": "https://github.com/google-gemini/gemini-skills",
+  "title": "google-gemini/gemini-skills",
+  "ts": 1797510511.7352283
+ },
+ {
+  "url": "https://news.ycombinator.com/item?id=50933107",
+  "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+  "ts": 1797510511.7352283
+ },
+ {
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+  "title": "Gemini Live 1 and Gemini Live Duplex 1",
+  "ts": 1797510511.7352283
+ },
+ {
+  "url": "https://dev.meta.ai/models/muse-ember",
+  "title": "Muse Ember 1.1",
+  "ts": 1797510511.7352283
+ },
+ {
+  "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+  "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+  "ts": 1797510511.7352283
+ },
+ {
+  "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+  "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+  "ts": 1797510511.7352283
+ },
+ {
+  "url": "https://www.php.net/archive/2026.php",
+  "title": "Upcoming Critical PHP Security Release",
+  "ts": 1797510511.7352283
+ },
+ {
+  "url": "https://seclists.org/oss-sec/2026/q4/1214",
+  "title": "Linux privilege escalation on every kernel from v4.20",
+  "ts": 1797510511.7352283
+ },
+ {
+  "url": "https://github.com/danieldaeschle/rusty-teams",
+  "title": "danieldaeschle/rusty-teams",
+  "ts": 1797510511.7352283
+ },
+ {
+  "url": "https://github.com/aquasecurity/trivy",
+  "title": "aquasecurity/trivy",
+  "ts": 1797510511.7352283
+ },
+ {
+  "url": "https://github.com/gofiber/fiber",
+  "title": "gofiber/fiber",
+  "ts": 1797510511.7352283
+ },
+ {
+  "url": "https://github.com/commaai/openpilot",
+  "title": "commaai/openpilot",
+  "ts": 1797510511.7352283
  }
 ]
