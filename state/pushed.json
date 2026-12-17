@@ -118,5 +118,65 @@
   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
   "ts": 1797424456.3411677
+ },
+ {
+  "url": "https://news.ycombinator.com/item?id=50927814",
+  "title": "I don't want your goddamn Claude output",
+  "ts": 1797468544.648737
+ },
+ {
+  "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+  "title": "AI undermines decades of research on effective problem solving",
+  "ts": 1797468544.648737
+ },
+ {
+  "url": "https://github.com/saadkamal/opensky",
+  "title": "Opensky – Open-source alternative to OpenAI Skydive",
+  "ts": 1797468544.648737
+ },
+ {
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "title": "Gemini Titanium",
+  "ts": 1797468544.648737
+ },
+ {
+  "url": "https://www.allstate.com/serviceupdate",
+  "title": "Allstate has been attacked almost continuously by AI tools",
+  "ts": 1797468544.648737
+ },
+ {
+  "url": "https://github.com/horizon-rust/horizon",
+  "title": "horizon-rust/horizon",
+  "ts": 1797468544.648737
+ },
+ {
+  "url": "https://wisdomtable.ai/",
+  "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+  "ts": 1797468544.648737
+ },
+ {
+  "url": "https://www.ruanyifeng.com/blog/2026/11/weekly-issue-418.html",
+  "title": "科技爱好者周刊（第 418 期）：如果科技停止在21世纪初",
+  "ts": 1797468544.648737
+ },
+ {
+  "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+  "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+  "ts": 1797468544.648737
+ },
+ {
+  "url": "https://www.ownyourphone.org/",
+  "title": "Own Your Phone Initiative",
+  "ts": 1797468544.648737
+ },
+ {
+  "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+  "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+  "ts": 1797468544.648737
+ },
+ {
+  "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+  "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+  "ts": 1797468544.648737
  }
 ]
