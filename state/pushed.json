@@ -393,5 +393,65 @@
   "url": "https://www.youtube.com/watch?v=qE5JRyqj7Ck",
   "title": "I Love APL and Tacit Programming [video]",
   "ts": 1797641199.3193624
+ },
+ {
+  "url": "https://github.com/google/GNM",
+  "title": "google/GNM",
+  "ts": 1797682993.2488458
+ },
+ {
+  "url": "https://github.com/HiveForensics-AI/knolo-core",
+  "title": "HiveForensics-AI/knolo-core",
+  "ts": 1797682993.2488458
+ },
+ {
+  "url": "https://github.com/antirez/ds4",
+  "title": "antirez/ds4",
+  "ts": 1797682993.2488458
+ },
+ {
+  "url": "https://github.com/0x4m4/hexstrike-ai",
+  "title": "0x4m4/hexstrike-ai",
+  "ts": 1797682993.2488458
+ },
+ {
+  "url": "https://news.ycombinator.com/item?id=50960937",
+  "title": "Ask HN: How can one help improve open models?",
+  "ts": 1797682993.2488458
+ },
+ {
+  "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "title": "Expanding our safeguards on AI research",
+  "ts": 1797682993.2488458
+ },
+ {
+  "url": "https://github.com/sickn33/agentic-awesome-skills",
+  "title": "sickn33/agentic-awesome-skills",
+  "ts": 1797682993.2488458
+ },
+ {
+  "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+  "title": "New versions of CockroachDB are going to be closed source",
+  "ts": 1797682993.2488458
+ },
+ {
+  "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+  "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+  "ts": 1797682993.2488458
+ },
+ {
+  "url": "https://trigger.dev/blog/deterministic-firecracker-vms",
+  "title": "Making Firecracker Deterministic",
+  "ts": 1797682993.2488458
+ },
+ {
+  "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+  "title": "Gitlab.com now supports post-quantum SSH keys",
+  "ts": 1797682993.2488458
+ },
+ {
+  "url": "https://opendingo.com/research/2026-11-popular-websites",
+  "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+  "ts": 1797682993.2488458
  }
 ]
