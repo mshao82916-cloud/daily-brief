@@ -333,5 +333,65 @@
   "url": "https://www.pi.website/blog/pi1",
   "title": "Π1: Expanding the Horizon of Physical Autonomy",
   "ts": 1797596929.186971
+ },
+ {
+  "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+  "title": "Three bugs in Anthropic's verified Rattle parser",
+  "ts": 1797641199.3193624
+ },
+ {
+  "url": "https://github.com/V3sr/chonk.cpp",
+  "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+  "ts": 1797641199.3193624
+ },
+ {
+  "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+  "title": "GPT‑Live‑1.2 with full-duplex video",
+  "ts": 1797641199.3193624
+ },
+ {
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+  "title": "Gemini Helium",
+  "ts": 1797641199.3193624
+ },
+ {
+  "url": "https://github.com/anthropics/rattle",
+  "title": "Anthropic's Rattle Language",
+  "ts": 1797641199.3193624
+ },
+ {
+  "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+  "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+  "ts": 1797641199.3193624
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.14168",
+  "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+  "ts": 1797641199.3193624
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.28930",
+  "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+  "ts": 1797641199.3193624
+ },
+ {
+  "url": "https://galatheus-labs.github.io/dawg/paper/tutorial.html",
+  "title": "DAWG – Generating transformer layers from scratch (interactive paper)",
+  "ts": 1797641199.3193624
+ },
+ {
+  "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+  "title": "The Future of Libjpeg-Turbo",
+  "ts": 1797641199.3193624
+ },
+ {
+  "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
+  "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+  "ts": 1797641199.3193624
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=qE5JRyqj7Ck",
+  "title": "I Love APL and Tacit Programming [video]",
+  "ts": 1797641199.3193624
  }
 ]
