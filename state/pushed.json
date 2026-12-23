@@ -803,5 +803,65 @@
   "url": "https://antigravity.google/blog/antigravity-mobile/",
   "title": "Google Antigravity on Android and iOS",
   "ts": 1797942903.3447156
+ },
+ {
+  "url": "https://github.com/google/skills",
+  "title": "google/skills",
+  "ts": 1797986916.440274
+ },
+ {
+  "url": "https://github.com/alibaba/open-code-review",
+  "title": "alibaba/open-code-review",
+  "ts": 1797986916.440274
+ },
+ {
+  "url": "https://mistral.ai/news/mistral-discovery/",
+  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+  "ts": 1797986916.440274
+ },
+ {
+  "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+  "title": "OpenRouter Introduces \"Verified ZDR\"",
+  "ts": 1797986916.440274
+ },
+ {
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+  "title": "Google got Gemini back to the frontier",
+  "ts": 1797986916.440274
+ },
+ {
+  "url": "https://openai.com/index/openai-safety-cases-update/",
+  "title": "An update on OpenAI's approach to safety cases",
+  "ts": 1797986916.440274
+ },
+ {
+  "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+  "title": "I do not consent to be governed by AI corporations",
+  "ts": 1797986916.440274
+ },
+ {
+  "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+  "title": "New York governor vetoes threat to the open web",
+  "ts": 1797986916.440274
+ },
+ {
+  "url": "https://github.com/anthropics/crypto-notes",
+  "title": "Anthropic's Crypto-Notes",
+  "ts": 1797986916.440274
+ },
+ {
+  "url": "https://news.ycombinator.com/item?id=51016411",
+  "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+  "ts": 1797986916.440274
+ },
+ {
+  "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+  "title": "My challenge to everyone making TLA+ model checkers",
+  "ts": 1797986916.440274
+ },
+ {
+  "url": "https://social.anoxinon.de/@Codeberg/117831508891479730",
+  "title": "Forgejo source repository compromised by disgruntled contributor",
+  "ts": 1797986916.440274
  }
 ]
