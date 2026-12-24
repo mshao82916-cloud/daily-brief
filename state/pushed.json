@@ -923,5 +923,65 @@
   "url": "https://news.ycombinator.com/item?id=51021542",
   "title": "Ask HN: What is your experience with DeepSeek harness?",
   "ts": 1798029266.8302395
+ },
+ {
+  "url": "https://github.com/mlflow/mlflow",
+  "title": "mlflow/mlflow",
+  "ts": 1798073247.8171706
+ },
+ {
+  "url": "https://github.com/vllm-project/vllm",
+  "title": "vllm-project/vllm",
+  "ts": 1798073247.8171706
+ },
+ {
+  "url": "https://github.com/n8n-io/n8n",
+  "title": "n8n-io/n8n",
+  "ts": 1798073247.8171706
+ },
+ {
+  "url": "https://github.com/appwrite/appwrite",
+  "title": "appwrite/appwrite",
+  "ts": 1798073247.8171706
+ },
+ {
+  "url": "https://github.com/erfanzar/inferrex",
+  "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+  "ts": 1798073247.8171706
+ },
+ {
+  "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+  "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+  "ts": 1798073247.8171706
+ },
+ {
+  "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+  "title": "We are entering the software singularity",
+  "ts": 1798073247.8171706
+ },
+ {
+  "url": "https://news.ycombinator.com/item?id=51027707",
+  "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+  "ts": 1798073247.8171706
+ },
+ {
+  "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+  "title": "Beating optimized CUDA with ordinary Rust",
+  "ts": 1798073247.8171706
+ },
+ {
+  "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+  "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+  "ts": 1798073247.8171706
+ },
+ {
+  "url": "https://devin.ai/blog/neon-vs-opus",
+  "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+  "ts": 1798073247.8171706
+ },
+ {
+  "url": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
+  "title": "Ironies of Automation [pdf]",
+  "ts": 1798073247.8171706
  }
 ]
