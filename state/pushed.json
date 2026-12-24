@@ -983,5 +983,65 @@
   "url": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
   "title": "Ironies of Automation [pdf]",
   "ts": 1798073247.8171706
+ },
+ {
+  "url": "https://github.com/google-gemini/demolab",
+  "title": "google-gemini/demolab",
+  "ts": 1798115748.48949
+ },
+ {
+  "url": "https://github.com/stablyai/orca",
+  "title": "stablyai/orca",
+  "ts": 1798115748.48949
+ },
+ {
+  "url": "https://github.com/BerriAI/litellm",
+  "title": "BerriAI/litellm",
+  "ts": 1798115748.48949
+ },
+ {
+  "url": "https://github.com/anthropics/skills",
+  "title": "anthropics/skills",
+  "ts": 1798115748.48949
+ },
+ {
+  "url": "https://github.com/anthropics/sandbox-runtime",
+  "title": "anthropics/sandbox-runtime",
+  "ts": 1798115748.48949
+ },
+ {
+  "url": "https://github.com/pydantic/monty",
+  "title": "pydantic/monty",
+  "ts": 1798115748.48949
+ },
+ {
+  "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+  "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+  "ts": 1798115748.48949
+ },
+ {
+  "url": "https://www.fermionresearch.com/research/neutrino-2/",
+  "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+  "ts": 1798115748.48949
+ },
+ {
+  "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+  "title": "New Inkling Interaction Model",
+  "ts": 1798115748.48949
+ },
+ {
+  "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+  "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+  "ts": 1798115748.48949
+ },
+ {
+  "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+  "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
+  "ts": 1798115748.48949
+ },
+ {
+  "url": "https://paulirish.github.io/chromatype/",
+  "title": "ChromaType: Syntax Highlighting Baked into the Font",
+  "ts": 1798115748.48949
  }
 ]
