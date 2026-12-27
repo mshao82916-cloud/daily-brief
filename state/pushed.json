@@ -1258,5 +1258,65 @@
   "url": "https://github.com/resarytrew/bookworm",
   "title": "Bookworm is a 3D PDF reader",
   "ts": 1798287964.8888865
+ },
+ {
+  "url": "https://github.com/agegr/pi-web",
+  "title": "agegr/pi-web",
+  "ts": 1798332252.3654482
+ },
+ {
+  "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+  "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+  "ts": 1798332252.3654482
+ },
+ {
+  "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+  "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+  "ts": 1798332252.3654482
+ },
+ {
+  "url": "https://news.ycombinator.com/item?id=51061881",
+  "title": "Tell HN: Everyone is building something and no one is using anything",
+  "ts": 1798332252.3654482
+ },
+ {
+  "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+  "title": "The bitter lesson of biology: Compute doesn’t always win",
+  "ts": 1798332252.3654482
+ },
+ {
+  "url": "https://cosyai.org/cooperative-self-hosting/",
+  "title": "CosyAI: Cooperative Self-Hosting",
+  "ts": 1798332252.3654482
+ },
+ {
+  "url": "https://rysana.com/ftlc",
+  "title": "C/C++: Faster Than Light Compiler",
+  "ts": 1798332252.3654482
+ },
+ {
+  "url": "https://obsidian.md/2026/",
+  "title": "State of Obsidian 2026",
+  "ts": 1798332252.3654482
+ },
+ {
+  "url": "https://blog.colelabs.dev/posts/irs-solving-part1/",
+  "title": "Can AI Do Your Taxes? Not Quite Yet",
+  "ts": 1798332252.3654482
+ },
+ {
+  "url": "https://namios.dev/#",
+  "title": "Simpler, Faster, Alternative to Nix",
+  "ts": 1798332252.3654482
+ },
+ {
+  "url": "https://github.com/bazelbuild/bazel/issues/32824",
+  "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+  "ts": 1798332252.3654482
+ },
+ {
+  "url": "https://moonotype.jross.dev/",
+  "title": "Moonotype: A font that runs Lua",
+  "ts": 1798332252.3654482
  }
 ]
