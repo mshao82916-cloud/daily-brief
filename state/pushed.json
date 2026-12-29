@@ -1498,5 +1498,65 @@
   "url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
   "title": "Exploring CPU Caches",
   "ts": 1798461485.098988
+ },
+ {
+  "url": "https://de-claude.net/",
+  "title": "Time to DeClaude",
+  "ts": 1798506909.6697643
+ },
+ {
+  "url": "https://github.com/LayoutXML/Umber-Finch-check",
+  "title": "Check if Claude's trojan ran on your device",
+  "ts": 1798506909.6697643
+ },
+ {
+  "url": "https://edison-land.github.io/fraude/?lang=en",
+  "title": "Fraude – Anthropic Wall of Shame",
+  "ts": 1798506909.6697643
+ },
+ {
+  "url": "https://lava.security/blog/ansible-galaxy-compromise",
+  "title": "Major breach of Ansible's official registry",
+  "ts": 1798506909.6697643
+ },
+ {
+  "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+  "title": "The Mind of a DeepSeek Engineer",
+  "ts": 1798506909.6697643
+ },
+ {
+  "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+  "title": "Anthropic is stealing researchers' work and banning their accounts?",
+  "ts": 1798506909.6697643
+ },
+ {
+  "url": "https://inference.coop/",
+  "title": "Inference Cooperative",
+  "ts": 1798506909.6697643
+ },
+ {
+  "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+  "title": "Lockfree Programming: A Mental Model",
+  "ts": 1798506909.6697643
+ },
+ {
+  "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
+  "title": "Beyond the Git bottleneck: scaling Git on any server",
+  "ts": 1798506909.6697643
+ },
+ {
+  "url": "https://lwn.net/Articles/1111617/",
+  "title": "Progress in the slow removal of high memory",
+  "ts": 1798506909.6697643
+ },
+ {
+  "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+  "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+  "ts": 1798506909.6697643
+ },
+ {
+  "url": "https://hendrvx.bearblog.dev/fingerprinting-the-encoder-part-ii/",
+  "title": "Fingerprinting the Encoder – Part II",
+  "ts": 1798506909.6697643
  }
 ]
