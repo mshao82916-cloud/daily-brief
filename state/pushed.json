@@ -1978,5 +1978,65 @@
   "url": "https://dr-knz.net/ha/",
   "title": "Home Assistant, beyond the light switch",
   "ts": 1798806883.5464592
+ },
+ {
+  "url": "https://news.ycombinator.com/item?id=51147014",
+  "title": "Ask HN: What tools are you using to avoid AI lock in?",
+  "ts": 1798850710.133175
+ },
+ {
+  "url": "https://microsoft.github.io/TRELLIS.3/",
+  "title": "TRELLIS.3",
+  "ts": 1798850710.133175
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.49265",
+  "title": "Detecting speech without AI in just 18 KiB of C",
+  "ts": 1798850710.133175
+ },
+ {
+  "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+  "title": "localhost has automatic subdomains",
+  "ts": 1798850710.133175
+ },
+ {
+  "url": "https://news.ycombinator.com/item?id=51150413",
+  "title": "Tell HN: Travis CI shutting down by July 2027",
+  "ts": 1798850710.133175
+ },
+ {
+  "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+  "title": "Newer Claude seems more willing to implement user tracking",
+  "ts": 1798850710.133175
+ },
+ {
+  "url": "https://timjansen.id/p/feed/post/21",
+  "title": "The frustrations of Show HN in the AI age",
+  "ts": 1798850710.133175
+ },
+ {
+  "url": "https://news.ycombinator.com/item?id=51146328",
+  "title": "Ask HN: What career will you switch to when AI replaces developers?",
+  "ts": 1798850710.133175
+ },
+ {
+  "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+  "title": "What if the bottleneck is software demand, not supply?",
+  "ts": 1798850710.133175
+ },
+ {
+  "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+  "title": "Outperforming Rust's HashMap with 300 Lines of C",
+  "ts": 1798850710.133175
+ },
+ {
+  "url": "https://arnaud-carre.github.io/2026-12-30-64K-Silhouette/",
+  "title": "How to squeeze a ballet into 64KiB",
+  "ts": 1798850710.133175
+ },
+ {
+  "url": "https://ooopsie.dev/",
+  "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+  "ts": 1798850710.133175
  }
 ]
